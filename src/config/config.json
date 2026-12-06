@@ -1,39 +1,34 @@
 {
-  "site": {
-    "title": "Bookworm Light Astro | Blog Template",
-    "base_url": "https://bookworm-light-astro.vercel.app",
-    "base_path": "/",
-    "trailing_slash": false,
-    "favicon": "/images/favicon.png",
-    "logo": "/images/logo.png",
-    "logo_width": "200",
-    "logo_height": "34",
-    "logo_text": "Bookworm Light"
+  "contactinfo": {
+    "address": "India",
+    "email": "hello@aryankr.com",
+    "phone": ""
   },
-
+  "google_tag_manager": {
+    "enable": false,
+    "gtm_id": ""
+  },
+  "metadata": {
+    "meta_author": "Class 12",
+    "meta_description": "Class 12 helps Indian students prepare for JEE Main, JEE Advanced, NEET UG and CBSE board exams with previous year papers, mock tests, NCERT solutions, cutoffs and counselling guides.",
+    "meta_image": "/images/og-image.png"
+  },
+  "params": {
+    "contact_form_action": "#",
+    "copyright": "Copyright © 2026 Class 12"
+  },
   "settings": {
     "pagination": 5
   },
-
-  "metadata": {
-    "meta_author": "Themefisher",
-    "meta_image": "/images/og-image.png",
-    "meta_description": "Bookworm Light Astro Blog Template"
-  },
-
-  "google_tag_manager": {
-    "enable": true,
-    "gtm_id": "GTM-XXXXXX"
-  },
-
-  "params": {
-    "contact_form_action": "#",
-    "copyright": "Copyright © 2026 a theme by [Themefisher](https://themefisher.com)"
-  },
-
-  "contactinfo": {
-    "address": "355 S Grand Ave <br/> Los Angeles, CA 90071",
-    "email": "info@bookworm.org",
-    "phone": "+800 567 1234"
+  "site": {
+    "base_path": "/",
+    "base_url": "https://class12.org",
+    "favicon": "/images/favicon.png",
+    "logo": "/images/logo.png",
+    "logo_height": "34",
+    "logo_text": "Class 12",
+    "logo_width": "200",
+    "title": "Class 12 | JEE, NEET & Board Exam Preparation",
+    "trailing_slash": false
   }
 }
