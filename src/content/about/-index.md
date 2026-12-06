@@ -1,7 +1,7 @@
 ---
 title: "About Class 12"
 meta_title: "About Class 12"
-image: ""
+image: "/images/author.png"
 draft: false
 
 what_i_do:
